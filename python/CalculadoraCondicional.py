@@ -39,12 +39,14 @@ while True:
         num1 = int(num1)
         num2 = input("ingresa el segundo numero: ")
         num2 = int(num2)
+        print("el resultado de la multiplicacion:",num1*num2)
     elif opcion == "5" :   
-        print("gracias")
+        print("gracias.")
 
         break
 
-    else:print("opcion incorrecta")
+    else:
+        print("opcion incorrecta")
     print("================================")
     print("             adios              ")
     print("================================")
